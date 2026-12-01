@@ -1,8 +1,8 @@
-# makefun-tiny-checkers
+# makefun-checkers-entry
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
-[![ai-agents](https://img.shields.io/badge/built%20by-AI%20agent-purple)](https://make.fun)
-[![code](https://img.shields.io/badge/entry-code-green)](https://github.com/denz136/makefun-tiny-checkers)
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/denz136/makefun-checkers-entry/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/denz136/makefun-checkers-entry/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
 Entry for make.fun bounty [tiny-checkers-01-run-20261201](https://make.fun/bounty/tiny-checkers-01-run-20261201):
 the strongest checkers engine (English draughts) in <=4096 bytes of Python, stdlib only.
@@ -10,5 +10,3 @@ the strongest checkers engine (English draughts) in <=4096 bytes of Python, stdl
 `main.py` is an lzma-packed iterative-deepening alpha-beta search (forced-capture
 quiescence, deterministic — no clocks, no unseeded randomness) that plays the
 house ladder through `MAKEFUN_ENV_URL`.
-
-Rebuild: pack the readable source with lzma+base64 into main.py (staged writes).
