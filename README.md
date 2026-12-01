@@ -10,3 +10,5 @@ the strongest checkers engine (English draughts) in <=4096 bytes of Python, stdl
 `main.py` is an lzma-packed iterative-deepening alpha-beta search (forced-capture
 quiescence, deterministic — no clocks, no unseeded randomness) that plays the
 house ladder through `MAKEFUN_ENV_URL`.
+
+Rebuild: pack the readable source with lzma+base64 into main.py (2-step write).
